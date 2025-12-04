@@ -1,0 +1,2 @@
+C:\Users\Lautaro\Desktop\C#\Agenda\agenda\agenda\obj\Debug\agenda.csproj.AssemblyReference.cache
+C:\Users\Lautaro\Desktop\C#\Agenda\agenda\agenda\obj\Debug\agenda.csproj.CoreCompileInputs.cache
